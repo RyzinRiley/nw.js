@@ -15,7 +15,7 @@
     "node"
   ],
   "devDependencies": {
-    "nw": "^0.13.0-beta6sdk"
+    "nw": "^0.109.0"
   },
   "scripts": {
     "start": "nw --version && nw ."
